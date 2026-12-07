@@ -6,6 +6,22 @@
   <img src="docs/arquitectura-aws-databricks.drawio.png" alt="Zenit architecture on AWS and Databricks">
 </p>
 
+> **Team project · Factored Hackathon 2026.** This is a fork of
+> [pqbas/zenit](https://github.com/pqbas/zenit), built by a team led by
+> [Percy Cubas](https://github.com/pqbas). See the
+> [contributors](https://github.com/pqbas/zenit/graphs/contributors).
+>
+> **My role (Diego Rojas, ~60 commits):** ML and analytics track.
+> - **Fraud-detection experiments** on the bank's Databricks data (CatBoost, causal XGBoost, ensembles), each
+>   spec'd before coding and published with reproducible notebooks and an honest evaluation, including the
+>   versions that did not beat the baseline and why
+> - **Model serving:** trained a model with an explicit serving-feature contract, generated predictions for the
+>   customer's own transactions and surfaced them, flagged as experimental, in the **advisor console**
+> - **Admin analytics:** fraud-intelligence and retention dashboards backed by cached, read-only
+>   Databricks reports, deployed and validated on AWS
+> - **Agent integration:** added the fraud/dispute status to the complaint workflow of the customer agent
+> - Five-slide presentation and demo runbook for the final pitch
+
 ## Features
 
 - AI customer agent (David) in Spanish and Portuguese: answers credit card and
